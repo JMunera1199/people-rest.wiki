@@ -40,3 +40,12 @@ http://localhost:8080/people/person/111-111-2222
 5. DELETE: /person/:socialSecurityNumber
 http://localhost:8080/people/person/111-111-1111
 ![](https://github.com/JMunera1199/people-rest/blob/master/testing/images/delete.PNG)
+
+# Testing with Curl
+1. Curl can also be used to test all of the endpoints listed in the previous section.
+
+```bash
+$ curl http://localhost:8080/people/person
+{"posts":[{"firstName":"Jane","lastName":"Doe","dateOfBirth":"01/01/1970","emailAd
+dress":"JaneDoe@gmail.com","socialSecurityNumber":"111-111-2224"}]}
+```
