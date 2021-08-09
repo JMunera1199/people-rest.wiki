@@ -12,7 +12,7 @@ http://localhost:8080/people/person/111-111-2222
 ![](https://github.com/JMunera1199/people-rest/blob/master/testing/images/post.PNG)
 
 2. GET: /person
-   http://localhost:8080/people/person
+http://localhost:8080/people/person
 ![](https://github.com/JMunera1199/people-rest/blob/master/testing/images/get_request_1.PNG)
 
 3. GET: /person/:socialSecurityNumber
