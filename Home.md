@@ -7,4 +7,5 @@
 # Testing with Postman
 1. GET /person
    http://localhost:8080/people/person
+![](https://github.com/JMunera1199/people-rest/blob/master/testing/images/get_request_1.PNG)
 
