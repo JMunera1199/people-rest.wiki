@@ -4,7 +4,7 @@
 2. Run npm install
 3. Run npm start to start the application
 
-#JSON Format
+# JSON Format
 1. The JSON schema enforces the following JSON format.
 ```json
 [
