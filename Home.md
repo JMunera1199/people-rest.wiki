@@ -4,6 +4,20 @@
 2. Run npm install
 3. Run npm start to start the application
 
+#JSON Format
+1. The JSON schema enforces the following JSON format.
+```json
+[
+    {
+        "firstName": "John",
+        "lastName": "Doe",
+        "dateOfBirth": "01/01/1970",
+        "emailAddress": "JohnDoe@gmail.com",
+        "socialSecurityNumber": "111-111-1111"
+    }
+]
+```
+
 # Testing with Postman
 1. Initially the persons.json file which holds all the data is an empty array.  A POST should be done first to populate the person.json file.  This is where all the People are stored and can be UPDATED and DELETED.
 
