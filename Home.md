@@ -22,7 +22,7 @@
 1. Initially the persons.json file which holds all the data is an empty array.  A POST should be done first to populate the person.json file.  This is where all the People are stored and can be UPDATED and DELETED.  In Postman click on the Body tab and make sure it is set to Raw and the dropdown is set to JSON.  This will send in the application/json header allowing it to pass validation.
 
 POST: /person
-http://localhost:8080/people/person/111-111-2222
+http://localhost:8080/people/person
 ![](https://github.com/JMunera1199/people-rest/blob/master/testing/images/post.PNG)
 
 2. GET: /person
