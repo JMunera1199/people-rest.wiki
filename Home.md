@@ -47,8 +47,8 @@ http://localhost:8080/people/person/111-111-1111
 ```bash
 $ curl -d '[{"firstName": "John", "lastName": "Doe", "dateOfBirth": "1990-01-01", "emailAddress": "JohnDoe@gmail.com", "socialSecurityNumber": "111-111-1111"]' -H 'Content-Type: application/json' http://localhost:8080/people/person
 ```
-1. Curl can also be used to test all of the endpoints listed in the previous section.
+2. GET
 
 ```bash
-$ curl http://localhost:8080/people/person {"posts":[{"firstName":"John","lastName":"Doe","dateOfBirth":"1990-01-01","emailAddress":"JohnDoe@gmail.com","socialSecurityNumber":"111-111-1111"}]}
+$ curl http://localhost:8080/people/person
 ```
