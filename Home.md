@@ -11,7 +11,7 @@
     {
         "firstName": "John",
         "lastName": "Doe",
-        "dateOfBirth": "01/01/1970",
+        "dateOfBirth": "1990-01-01",
         "emailAddress": "JohnDoe@gmail.com",
         "socialSecurityNumber": "111-111-1111"
     }
@@ -42,10 +42,13 @@ http://localhost:8080/people/person/111-111-1111
 ![](https://github.com/JMunera1199/people-rest/blob/master/testing/images/delete.PNG)
 
 # Testing with Curl
+1. POST
+
+```bash
+$ curl -d '[{"firstName": "John", "lastName": "Doe", "dateOfBirth": "1990-01-01", "emailAddress": "JohnDoe@gmail.com", "socialSecurityNumber": "111-111-1111"]' -H 'Content-Type: application/json' http://localhost:8080/people/person
+```
 1. Curl can also be used to test all of the endpoints listed in the previous section.
 
 ```bash
-$ curl http://localhost:8080/people/person
-{"posts":[{"firstName":"Jane","lastName":"Doe","dateOfBirth":"01/01/1970","emailAd
-dress":"JaneDoe@gmail.com","socialSecurityNumber":"111-111-2224"}]}
+$ curl http://localhost:8080/people/person {"posts":[{"firstName":"John","lastName":"Doe","dateOfBirth":"1990-01-01","emailAddress":"JohnDoe@gmail.com","socialSecurityNumber":"111-111-1111"}]}
 ```
