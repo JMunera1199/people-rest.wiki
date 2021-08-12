@@ -45,10 +45,23 @@ http://localhost:8080/people/person/111-111-1111
 1. POST
 
 ```bash
-$ curl -d '[{"firstName": "John", "lastName": "Doe", "dateOfBirth": "1990-01-01", "emailAddress": "JohnDoe@gmail.com", "socialSecurityNumber": "111-111-1111"]' -H 'Content-Type: application/json' http://localhost:8080/people/person
+$ curl -d '[{"firstName": "John", "lastName": "Doe", "dateOfBirth": "1990-01-01", "emailAddress": "JohnDoe@gmail.com", "socialSecurityNumber": "111-111-1111"}]' -H 'Content-Type: application/json' http://localhost:8080/people/person
 ```
+
 2. GET
 
 ```bash
 $ curl http://localhost:8080/people/person
+```
+
+3. GET with parameter
+
+```bash
+$curl http://localhost:8080/people/person/111-111-1111
+```
+
+4. PUT
+
+```bash
+$ curl -X PUT -d '[{"firstName": "Jane", "lastName": "Doe", "dateOfBirth": "2021-01-01", "emailAddress": "JaneDoe@gmail.com", "socialSecurityNumber": "111-111-1111"}]' -H 'Content-Type: application/json' http://localhost:8080/people/person/111-11-1111
 ```
